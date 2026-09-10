@@ -1,16 +1,40 @@
-import { useState } from 'react';
+import { useState, useRef } from 'react';
 import type { FormEvent } from 'react';
+import emailjs from '@emailjs/browser';
 import { SectionHeading } from '@/components/ui/SectionHeading';
 import { Button } from '@/components/ui/Button';
 
-export function Contact() {
-  const [form, setForm] = useState({ name: '', email: '', message: '' });
+const EMAILJS_SERVICE_ID = import.meta.env.VITE_EMAILJS_SERVICE_ID ?? '';
+const EMAILJS_TEMPLATE_ID = import.meta.env.VITE_EMAILJS_TEMPLATE_ID ?? '';
+const EMAILJS_PUBLIC_KEY = import.meta.env.VITE_EMAILJS_PUBLIC_KEY ?? '';
 
-  const handleSubmit = (e: FormEvent) => {
+type Status = 'idle' | 'sending' | 'sent' | 'error';
+
+export function Contact() {
+  const formRef = useRef<HTMLFormElement>(null);
+  const [form, setForm] = useState({ name: '', email: '', message: '' });
+  const [status, setStatus] = useState<Status>('idle');
+
+  const handleSubmit = async (e: FormEvent) => {
     e.preventDefault();
-    const subject = encodeURIComponent(`Project inquiry from ${form.name}`);
-    const body = encodeURIComponent(form.message);
-    window.location.href = `mailto:huzaifa.hashmi@xphyre.com?subject=${subject}&body=${body}`;
+    if (!formRef.current) return;
+
+    setStatus('sending');
+
+    try {
+      await emailjs.sendForm(
+        EMAILJS_SERVICE_ID,
+        EMAILJS_TEMPLATE_ID,
+        formRef.current,
+        EMAILJS_PUBLIC_KEY,
+      );
+      setStatus('sent');
+      setForm({ name: '', email: '', message: '' });
+      setTimeout(() => setStatus('idle'), 4000);
+    } catch {
+      setStatus('error');
+      setTimeout(() => setStatus('idle'), 4000);
+    }
   };
 
   return (
@@ -23,7 +47,7 @@ export function Contact() {
         />
 
         <div className="grid gap-16 lg:grid-cols-2">
-          <form onSubmit={handleSubmit} className="space-y-6">
+          <form ref={formRef} onSubmit={handleSubmit} className="space-y-6">
             <div>
               <label
                 htmlFor="name"
@@ -33,6 +57,7 @@ export function Contact() {
               </label>
               <input
                 id="name"
+                name="from_name"
                 type="text"
                 required
                 value={form.name}
@@ -50,6 +75,7 @@ export function Contact() {
               </label>
               <input
                 id="email"
+                name="reply_to"
                 type="email"
                 required
                 value={form.email}
@@ -67,6 +93,7 @@ export function Contact() {
               </label>
               <textarea
                 id="message"
+                name="message"
                 rows={5}
                 required
                 value={form.message}
@@ -75,19 +102,50 @@ export function Contact() {
                 placeholder="Tell me about your project..."
               />
             </div>
-            <Button type="submit" variant="primary">
-              Send Message
+
+            <Button
+              type="submit"
+              variant="primary"
+              disabled={status === 'sending'}
+            >
+              {status === 'sending'
+                ? 'Sending...'
+                : status === 'sent'
+                  ? 'Message Sent!'
+                  : status === 'error'
+                    ? 'Failed — Try Again'
+                    : 'Send Message'}
             </Button>
+
+            {status === 'sent' && (
+              <p className="text-sm text-green-600">
+                Thanks! I'll get back to you soon.
+              </p>
+            )}
+            {status === 'error' && (
+              <p className="text-sm text-red-600">
+                Something went wrong. Please try again or email me directly.
+              </p>
+            )}
           </form>
 
           <div className="space-y-8">
             <div>
               <h3 className="text-sm font-semibold text-slate-900">Email</h3>
               <a
-                href="mailto:huzaifa.hashmi@xphyre.com"
+                href="mailto:huzaifaafraz90@gmail.com"
                 className="mt-1 block text-sm text-sky-600 hover:text-sky-700"
               >
-                huzaifa.hashmi@xphyre.com
+                huzaifaafraz90@gmail.com
+              </a>
+            </div>
+            <div>
+              <h3 className="text-sm font-semibold text-slate-900">Phone</h3>
+              <a
+                href="tel:+923111553572"
+                className="mt-1 block text-sm text-sky-600 hover:text-sky-700"
+              >
+                +92 311 1553572
               </a>
             </div>
             <div>
