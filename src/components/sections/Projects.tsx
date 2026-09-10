@@ -1,8 +1,15 @@
+import { useState } from 'react';
 import { SectionHeading } from '@/components/ui/SectionHeading';
 import { Tag } from '@/components/ui/Tag';
 import { projects } from '@/data';
 
+const INITIAL_COUNT = 3;
+
 export function Projects() {
+  const [showAll, setShowAll] = useState(false);
+  const visible = showAll ? projects : projects.slice(0, INITIAL_COUNT);
+  const hasMore = projects.length > INITIAL_COUNT;
+
   return (
     <section id="projects" className="bg-white py-24">
       <div className="mx-auto max-w-6xl px-6">
@@ -13,7 +20,7 @@ export function Projects() {
         />
 
         <div className="space-y-20">
-          {projects.map((project) => (
+          {visible.map((project) => (
             <article
               key={project.title}
               className="border border-slate-200 bg-white"
@@ -80,6 +87,51 @@ export function Projects() {
             </article>
           ))}
         </div>
+
+        {hasMore && (
+          <div className="mt-16 text-center">
+            <button
+              onClick={() => setShowAll(!showAll)}
+              className="inline-flex items-center gap-2 border border-slate-300 bg-white px-8 py-3 text-sm font-semibold text-slate-700 transition-colors hover:border-sky-400 hover:text-sky-600"
+            >
+              {showAll ? (
+                <>
+                  Show Less
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="16"
+                    height="16"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    strokeWidth="2"
+                    strokeLinecap="square"
+                    strokeLinejoin="miter"
+                  >
+                    <polyline points="18 15 12 9 6 15" />
+                  </svg>
+                </>
+              ) : (
+                <>
+                  View All {projects.length} Projects
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="16"
+                    height="16"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    strokeWidth="2"
+                    strokeLinecap="square"
+                    strokeLinejoin="miter"
+                  >
+                    <polyline points="6 9 12 15 18 9" />
+                  </svg>
+                </>
+              )}
+            </button>
+          </div>
+        )}
       </div>
     </section>
   );
