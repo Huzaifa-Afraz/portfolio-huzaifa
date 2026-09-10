@@ -134,4 +134,80 @@ export const projects: Project[] = [
     ],
     role: 'Frontend Developer — designed and built the complete WordPress website as a client project at UIDesignz.',
   },
+  {
+    title: 'EternaTrust',
+    subtitle: 'Digital life insurance platform trusted by 100K+ families',
+    tags: [
+      'Next.js',
+      'React.js',
+      'TypeScript',
+      'Responsive UI',
+      'SEO',
+    ],
+    problem:
+      'A digital insurance company needed a consumer-facing website that could simplify the life insurance buying experience — replacing traditional medical exams and paperwork with an instant, online quote-and-apply flow.',
+    solution:
+      'Built the public-facing website in Next.js with a streamlined quote engine, health questionnaire flow, product comparison pages, and conversion-optimized landing pages. Also built the EternaSync agent portal (see separate case study).',
+    results:
+      'Launched a platform trusted by 100K+ families, offering instant approval in 7–10 minutes with no medical exams, serving applicants aged 25–85 across multiple insurance products.',
+    features: [
+      'Instant quote engine',
+      'Health questionnaire flow',
+      'Product comparison pages',
+      'Multi-carrier support',
+      'AI assistant integration',
+    ],
+    role: 'Frontend Engineer — built the complete consumer-facing Next.js website and connected it to the EternaSync agent ecosystem.',
+  },
+  {
+    title: 'Xphyre Inc.',
+    subtitle: 'Serverless backend for a multi-venture holding company platform',
+    tags: [
+      'AWS Lambda',
+      'DynamoDB',
+      'API Gateway',
+      'Serverless',
+      'Node.js',
+    ],
+    problem:
+      'A holding company operating five active businesses across telecom, insurance, gaming, healthcare, and retail needed a scalable, cost-efficient backend to power its corporate platform and shared operational services.',
+    solution:
+      'Designed and built serverless backend services using AWS Lambda functions and DynamoDB, with API Gateway for routing — supporting the corporate website and internal operational workflows across the portfolio.',
+    results:
+      'Delivered a serverless architecture supporting five operating businesses and three upcoming ventures, with zero-maintenance infrastructure that scales automatically with demand.',
+    features: [
+      'Lambda functions',
+      'DynamoDB data layer',
+      'API Gateway routing',
+      'Multi-business support',
+      'Auto-scaling infrastructure',
+    ],
+    role: 'Backend Engineer — designed and built the serverless backend powering the Xphyre corporate platform at Xphyre Inc.',
+  },
+  {
+    title: 'Xphyre Telecom',
+    subtitle: 'Backend for carrier-grade voice and messaging infrastructure',
+    tags: [
+      'AWS Lambda',
+      'DynamoDB',
+      'API Gateway',
+      'Serverless',
+      'Node.js',
+      'VoIP/SIP',
+    ],
+    problem:
+      'A telecom subsidiary needed a robust serverless backend to support carrier-grade voice origination/termination, SIP trunking, DID provisioning, number porting workflows, and A2P messaging — all with strict compliance and real-time monitoring.',
+    solution:
+      'Built Lambda-based backend services with DynamoDB for managing SIP trunking configurations, DID number provisioning, porting validation workflows, call detail records, and compliance enforcement including STIR/SHAKEN and robocall mitigation.',
+    results:
+      'Delivered a production backend powering voice and messaging services for call centers, SaaS platforms, and enterprise clients with 24/7 NOC support and compliance-enforced operations.',
+    features: [
+      'SIP trunking APIs',
+      'DID provisioning',
+      'Number porting workflows',
+      'Call detail records',
+      'STIR/SHAKEN compliance',
+    ],
+    role: 'Backend Engineer — built the serverless Lambda + DynamoDB backend powering Xphyre Telecom\'s voice and messaging infrastructure at Xphyre Inc.',
+  },
 ];
