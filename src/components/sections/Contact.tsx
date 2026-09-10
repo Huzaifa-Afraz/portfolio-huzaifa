@@ -37,7 +37,7 @@ export function Contact() {
                 required
                 value={form.name}
                 onChange={(e) => setForm({ ...form, name: e.target.value })}
-                className="mt-1 block w-full border border-slate-300 bg-white px-4 py-3 text-sm text-slate-900 placeholder-slate-400 transition-colors focus:border-indigo-500 focus:outline-none"
+                className="mt-1 block w-full border border-slate-300 bg-white px-4 py-3 text-sm text-slate-900 placeholder-slate-400 transition-colors focus:border-sky-500 focus:outline-none"
                 placeholder="Your name"
               />
             </div>
@@ -54,7 +54,7 @@ export function Contact() {
                 required
                 value={form.email}
                 onChange={(e) => setForm({ ...form, email: e.target.value })}
-                className="mt-1 block w-full border border-slate-300 bg-white px-4 py-3 text-sm text-slate-900 placeholder-slate-400 transition-colors focus:border-indigo-500 focus:outline-none"
+                className="mt-1 block w-full border border-slate-300 bg-white px-4 py-3 text-sm text-slate-900 placeholder-slate-400 transition-colors focus:border-sky-500 focus:outline-none"
                 placeholder="your@email.com"
               />
             </div>
@@ -71,7 +71,7 @@ export function Contact() {
                 required
                 value={form.message}
                 onChange={(e) => setForm({ ...form, message: e.target.value })}
-                className="mt-1 block w-full resize-none border border-slate-300 bg-white px-4 py-3 text-sm text-slate-900 placeholder-slate-400 transition-colors focus:border-indigo-500 focus:outline-none"
+                className="mt-1 block w-full resize-none border border-slate-300 bg-white px-4 py-3 text-sm text-slate-900 placeholder-slate-400 transition-colors focus:border-sky-500 focus:outline-none"
                 placeholder="Tell me about your project..."
               />
             </div>
@@ -85,7 +85,7 @@ export function Contact() {
               <h3 className="text-sm font-semibold text-slate-900">Email</h3>
               <a
                 href="mailto:huzaifa.hashmi@xphyre.com"
-                className="mt-1 block text-sm text-indigo-600 hover:text-indigo-700"
+                className="mt-1 block text-sm text-sky-600 hover:text-sky-700"
               >
                 huzaifa.hashmi@xphyre.com
               </a>
@@ -96,7 +96,7 @@ export function Contact() {
                 href="https://linkedin.com/in/huzaifa-afraz"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="mt-1 block text-sm text-indigo-600 hover:text-indigo-700"
+                className="mt-1 block text-sm text-sky-600 hover:text-sky-700"
               >
                 linkedin.com/in/huzaifa-afraz
               </a>
@@ -107,7 +107,7 @@ export function Contact() {
                 href="https://github.com/huzaifa-afraz"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="mt-1 block text-sm text-indigo-600 hover:text-indigo-700"
+                className="mt-1 block text-sm text-sky-600 hover:text-sky-700"
               >
                 github.com/huzaifa-afraz
               </a>

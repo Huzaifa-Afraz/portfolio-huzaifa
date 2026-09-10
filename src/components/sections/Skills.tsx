@@ -41,7 +41,7 @@ export function Skills() {
                 key={item}
                 className="flex items-start gap-3 text-sm text-slate-600"
               >
-                <span className="mt-1.5 h-1.5 w-1.5 shrink-0 bg-indigo-500" />
+                <span className="mt-1.5 h-1.5 w-1.5 shrink-0 bg-sky-500" />
                 {item}
               </li>
             ))}

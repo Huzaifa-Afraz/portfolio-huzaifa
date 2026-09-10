@@ -21,7 +21,7 @@ export function Hero() {
           <h1 className="mt-8 text-4xl font-bold leading-tight tracking-tight text-slate-900 sm:text-5xl lg:text-6xl">
             Huzaifa Afraz
           </h1>
-          <p className="mt-2 text-2xl font-semibold text-indigo-600 sm:text-3xl">
+          <p className="mt-2 text-2xl font-semibold text-sky-600 sm:text-3xl">
             Full-Stack Engineer.
           </p>
 

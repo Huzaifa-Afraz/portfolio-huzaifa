@@ -4,7 +4,7 @@ export function Footer() {
       <div className="mx-auto flex max-w-6xl flex-col items-center justify-between gap-4 px-6 py-8 sm:flex-row">
         <div>
           <a href="#" className="text-lg font-bold text-slate-900">
-            Huzaifa<span className="text-indigo-600">.</span>
+            Huzaifa<span className="text-sky-600">.</span>
           </a>
           <p className="mt-1 text-sm text-slate-400">
             Full-Stack Engineer &middot; Islamabad, Pakistan &middot; UTC+5

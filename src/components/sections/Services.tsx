@@ -31,14 +31,14 @@ export function Services() {
                       key={item}
                       className="flex items-start gap-2 text-sm text-slate-600"
                     >
-                      <span className="mt-1.5 h-1 w-1 shrink-0 bg-indigo-500" />
+                      <span className="mt-1.5 h-1 w-1 shrink-0 bg-sky-500" />
                       {item}
                     </li>
                   ))}
                 </ul>
               </div>
 
-              <p className="mt-auto pt-6 text-xs font-medium text-indigo-600">
+              <p className="mt-auto pt-6 text-xs font-medium text-sky-600">
                 {service.deliverable}
               </p>
             </div>

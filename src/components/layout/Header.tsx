@@ -16,7 +16,7 @@ export function Header() {
     <header className="fixed top-0 z-50 w-full border-b border-slate-200 bg-white/95 backdrop-blur-sm">
       <div className="mx-auto flex h-16 max-w-6xl items-center justify-between px-6">
         <a href="#" className="text-lg font-bold text-slate-900">
-          Huzaifa<span className="text-indigo-600">.</span>
+          Huzaifa<span className="text-sky-600">.</span>
         </a>
 
         <nav className="hidden items-center gap-8 md:flex">

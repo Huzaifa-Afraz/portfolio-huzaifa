@@ -6,13 +6,13 @@ const variants: Record<Variant, string> = {
   primary:
     'bg-slate-900 text-white hover:bg-slate-800 border border-slate-900',
   secondary:
-    'bg-indigo-600 text-white hover:bg-indigo-700 border border-indigo-600',
+    'bg-sky-600 text-white hover:bg-sky-700 border border-sky-600',
   outline:
     'bg-transparent text-slate-700 hover:bg-slate-50 border border-slate-300',
 };
 
 const base =
-  'inline-flex items-center justify-center gap-2 px-6 py-3 text-sm font-medium transition-colors duration-150 focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:ring-offset-2';
+  'inline-flex items-center justify-center gap-2 px-6 py-3 text-sm font-medium transition-colors duration-150 focus:outline-none focus:ring-2 focus:ring-sky-500 focus:ring-offset-2';
 
 interface ButtonProps extends ButtonHTMLAttributes<HTMLButtonElement> {
   variant?: Variant;

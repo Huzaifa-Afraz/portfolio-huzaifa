@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
   <rect width="32" height="32" fill="#0f172a"/>
   <text x="6" y="24" font-family="system-ui" font-size="22" font-weight="700" fill="#ffffff">H</text>
-  <rect x="23" y="4" width="5" height="5" fill="#6366f1"/>
+  <rect x="23" y="4" width="5" height="5" fill="#40a9ff"/>
 </svg>

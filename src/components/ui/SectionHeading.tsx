@@ -8,7 +8,7 @@ export function SectionHeading({ label, title, description }: SectionHeadingProp
   return (
     <div className="mb-16">
       {label && (
-        <span className="text-xs font-semibold uppercase tracking-[0.2em] text-indigo-600">
+        <span className="text-xs font-semibold uppercase tracking-[0.2em] text-sky-600">
           {label}
         </span>
       )}

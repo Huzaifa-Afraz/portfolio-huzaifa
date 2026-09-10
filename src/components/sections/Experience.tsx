@@ -14,7 +14,7 @@ export function Experience() {
               className={`relative pb-12 ${i === experience.length - 1 ? 'pb-0' : ''}`}
             >
               {/* Timeline dot */}
-              <div className="absolute -left-[calc(2rem+4px)] top-1 h-2 w-2 bg-indigo-600" />
+              <div className="absolute -left-[calc(2rem+4px)] top-1 h-2 w-2 bg-sky-600" />
 
               <span className="text-xs font-medium text-slate-400">
                 {role.period}
@@ -22,7 +22,7 @@ export function Experience() {
               <h3 className="mt-1 text-lg font-semibold text-slate-900">
                 {role.title}
               </h3>
-              <p className="text-sm font-medium text-indigo-600">
+              <p className="text-sm font-medium text-sky-600">
                 {role.company}
                 {role.location && (
                   <span className="text-slate-400">
