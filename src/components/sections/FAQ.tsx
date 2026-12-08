@@ -6,7 +6,7 @@ export function FAQ() {
   const [openIndex, setOpenIndex] = useState<number | null>(null);
 
   return (
-    <section className="bg-white py-24">
+    <section className="bg-white py-14 sm:py-20">
       <div className="mx-auto max-w-3xl px-6">
         <SectionHeading title="Frequently Asked Questions" />
 

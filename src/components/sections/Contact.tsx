@@ -38,7 +38,7 @@ export function Contact() {
   };
 
   return (
-    <section id="contact" className="border-t border-slate-200 bg-slate-50 py-24">
+    <section id="contact" className="border-t border-slate-200 bg-slate-50 py-14 sm:py-20">
       <div className="mx-auto max-w-6xl px-6">
         <SectionHeading
           label="Contact"

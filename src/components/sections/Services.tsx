@@ -3,7 +3,7 @@ import { services } from '@/data';
 
 export function Services() {
   return (
-    <section id="services" className="border-t border-slate-200 bg-slate-50 py-24">
+    <section id="services" className="border-t border-slate-200 bg-slate-50 py-14 sm:py-20">
       <div className="mx-auto max-w-6xl px-6">
         <SectionHeading
           label="Services"
@@ -11,9 +11,12 @@ export function Services() {
           description="End-to-end development services for businesses that need reliable, scalable web solutions."
         />
 
-        <div className="grid gap-px bg-slate-200 sm:grid-cols-2 lg:grid-cols-3">
+        <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
           {services.map((service) => (
-            <div key={service.title} className="flex flex-col bg-white p-8">
+            <div
+              key={service.title}
+              className="flex flex-col rounded-xl border border-slate-200 bg-white p-8 transition-shadow duration-150 hover:shadow-md"
+            >
               <h3 className="text-base font-semibold text-slate-900">
                 {service.title}
               </h3>

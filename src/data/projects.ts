@@ -18,7 +18,7 @@ export const projects: Project[] = [
     solution:
       'Built and optimized React/Next.js interfaces, Node.js/NestJS services, PostgreSQL data workflows, Okta SSO, background jobs, and AWS deployment infrastructure.',
     results:
-      'Improved query performance by 40%, reduced average page load time by 2 seconds, and sustained 99.9% uptime for portals serving 10,000+ users.',
+      'Delivered multi-tenant workflows, Okta SSO with granular RBAC, a BullMQ-powered carrier-API sync with Redis caching, and AWS deployment with CI/CD.',
     features: [
       'Policy lifecycle workflows',
       'Multi-role RBAC',
@@ -26,26 +26,25 @@ export const projects: Project[] = [
       'Audit logs & reporting',
       'Redis/BullMQ jobs',
     ],
-    role: 'Lead Full-Stack Engineer — product delivery, architecture, integrations, performance, cloud infrastructure, and engineering leadership.',
+    role: 'Full-Stack Engineer — product delivery, architecture, integrations, performance, and cloud infrastructure.',
   },
   {
     title: 'Cademys',
-    subtitle: 'Learning management platform for 4,000+ registered learners',
+    subtitle: 'Learning management platform for 6,200+ registered learners',
     tags: [
       'Next.js',
       'React.js',
       'Node.js',
       'NestJS',
       'PostgreSQL',
-      'AWS',
       'CodeIgniter',
     ],
     problem:
       'A legacy CodeIgniter learning platform needed ongoing product development and a path to a scalable modern architecture without disrupting active learners.',
     solution:
-      'Led the technical rebuild with Next.js, React, Node.js, NestJS, PostgreSQL, and AWS while delivering course, enrollment, certificate, access, and payment workflows.',
+      'Led the technical rebuild with Next.js, React, Node.js, NestJS, and PostgreSQL — deployed on a Docker VPS — while delivering course, enrollment, certificate, access, and payment workflows.',
     results:
-      'Supports 4,000+ registered learners with integrated payments, protected video delivery, discounts, progress tracking, and automated order processing.',
+      'Supports 6,200+ registered learners with integrated payments, protected video delivery, discounts, progress tracking, and automated order processing.',
     features: [
       'Course management',
       'Progress & certificates',
@@ -53,11 +52,32 @@ export const projects: Project[] = [
       'Coupon pricing',
       'Protected video delivery',
     ],
-    role: 'Full-Stack Engineer & Technical Lead — sole owner of architecture, development, feature planning, cloud deployment, and technical decisions.',
+    role: 'Co-Founder & Full-Stack Engineer — sole owner of architecture, development, feature planning, cloud deployment, and technical decisions.',
+    link: 'https://cademys.com',
+  },
+  {
+    title: 'Lemon Squeezy → Whop Migration',
+    subtitle: 'Zero-disruption payment gateway switch on a live platform',
+    tags: ['NestJS', 'Next.js', 'PostgreSQL', 'Whop', 'Payments', 'Webhooks'],
+    problem:
+      'Lemon Squeezy announced it will stop processing payments on March 31, 2027, and offered no migration path for our country. Cademys needed a new merchant of record for all international checkouts without disrupting 6,200+ learners.',
+    solution:
+      'Integrated Whop as a pluggable payment gateway in the NestJS backend, with test/live credentials managed from the admin dashboard. Kept the exact same checkout flow on web and mobile, took Whop live with real payments, verified it end to end, then switched off Lemon Squeezy checkout.',
+    results:
+      'Students kept the same Enroll button, the same steps, and instant course access after payment. The switch happened months before the deadline with no change to the buying experience.',
+    features: [
+      'Pluggable gateways',
+      'Same checkout UX',
+      'Instant access delivery',
+      'Safe cut-over',
+      'Merchant-of-record compliance',
+    ],
+    role: 'Full-Stack Engineer — gateway integration, checkout flow, cut-over plan, and compliance updates.',
+    link: 'https://cademys.com',
   },
   {
     title: 'Mawsool',
-    subtitle: 'B2B lead generation platform with 1B+ verified contacts',
+    subtitle: 'B2B lead generation platform with 1B+ contacts',
     tags: [
       'React.js',
       'TypeScript',
@@ -71,7 +91,7 @@ export const projects: Project[] = [
     solution:
       'Built the full product frontend in React, including advanced lead search with multi-field filters, paginated data tables, CRM pipeline views, multi-channel campaign management UI, and analytics dashboards with real-time data.',
     results:
-      'Delivered a responsive, data-dense product interface that powers lead discovery across 1B+ contacts with 98%+ email accuracy, serving sales teams targeting global and MENA markets.',
+      'Delivered a responsive, data-dense product interface for lead search, CRM, campaigns, and analytics, used by sales teams in global and MENA markets.',
     features: [
       'Lead search & filters',
       'CRM pipeline views',
@@ -80,6 +100,7 @@ export const projects: Project[] = [
       'Real-time data tables',
     ],
     role: 'Frontend Engineer — full product UI ownership including search, CRM, campaigns, analytics, and data visualization interfaces.',
+    link: 'https://mawsool.tech',
   },
   {
     title: 'UIDesignz',
@@ -98,7 +119,7 @@ export const projects: Project[] = [
     solution:
       'Built the uidesignz.com marketing site with hand-coded HTML, CSS, and JavaScript. Delivered 10+ client projects using React, Node.js, and REST APIs — translating Figma designs into responsive, production-grade applications.',
     results:
-      'Contributed to a portfolio serving 750+ companies, supported the agency through 9,000+ 5-star ratings, and shipped client applications handling 500+ concurrent users.',
+      'Contributed to a portfolio serving 750+ companies, shipped client applications handling 500+ concurrent users, and consistently earned strong client reviews.',
     features: [
       'Agency website',
       'Client project delivery',
@@ -158,6 +179,7 @@ export const projects: Project[] = [
       'AI assistant integration',
     ],
     role: 'Frontend Engineer — built the complete consumer-facing Next.js website and connected it to the EternaSync agent ecosystem.',
+    link: 'https://eternatrustgroup.com',
   },
   {
     title: 'Xphyre Inc.',
@@ -209,5 +231,6 @@ export const projects: Project[] = [
       'STIR/SHAKEN compliance',
     ],
     role: 'Backend Engineer — built the serverless Lambda + DynamoDB backend powering Xphyre Telecom\'s voice and messaging infrastructure at Xphyre Inc.',
+    link: 'https://xphyretelecom.com',
   },
 ];

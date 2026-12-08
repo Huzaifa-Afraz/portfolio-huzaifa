@@ -30,8 +30,15 @@ export function Header() {
             </a>
           ))}
           <a
+            href="/Huzaifa_Afraz_Full_Stack_Developer_CV.pdf"
+            download
+            className="text-sm text-slate-500 transition-colors hover:text-slate-900"
+          >
+            Download CV
+          </a>
+          <a
             href="#contact"
-            className="border border-slate-900 bg-slate-900 px-4 py-2 text-sm font-medium text-white transition-colors hover:bg-slate-800"
+            className="border border-sky-600 bg-sky-600 px-4 py-2 text-sm font-medium text-white transition-colors hover:bg-sky-700"
           >
             Let's Talk
           </a>
@@ -73,9 +80,17 @@ export function Header() {
               </a>
             ))}
             <a
+              href="/Huzaifa_Afraz_Full_Stack_Developer_CV.pdf"
+              download
+              onClick={() => setOpen(false)}
+              className="text-sm text-slate-600 transition-colors hover:text-slate-900"
+            >
+              Download CV
+            </a>
+            <a
               href="#contact"
               onClick={() => setOpen(false)}
-              className="mt-2 border border-slate-900 bg-slate-900 px-4 py-2 text-center text-sm font-medium text-white"
+              className="mt-2 border border-sky-600 bg-sky-600 px-4 py-2 text-center text-sm font-medium text-white"
             >
               Let's Talk
             </a>

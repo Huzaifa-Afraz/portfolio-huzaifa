@@ -11,7 +11,7 @@ export function Hero() {
             {stack.map((item) => (
               <span
                 key={item}
-                className="border border-slate-200 px-3 py-1 text-xs font-medium text-slate-500"
+                className="rounded-full bg-sky-50 px-3 py-1 text-xs font-medium text-sky-700"
               >
                 {item}
               </span>
@@ -37,6 +37,13 @@ export function Hero() {
             </LinkButton>
             <LinkButton href="#projects" variant="outline">
               View Projects
+            </LinkButton>
+            <LinkButton
+              href="/Huzaifa_Afraz_Full_Stack_Developer_CV.pdf"
+              download
+              variant="outline"
+            >
+              Download CV
             </LinkButton>
           </div>
         </div>

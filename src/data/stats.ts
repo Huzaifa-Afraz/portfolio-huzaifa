@@ -5,24 +5,23 @@ export const stats: Stat[] = [
     value: '3+',
     label: 'Years in Production',
     description:
-      'Professional full-stack experience across insurance SaaS, learning platforms, and client applications.',
+      'Full-stack experience across insurance SaaS, learning platforms, and client applications.',
   },
   {
-    value: '15+',
-    label: 'Applications Delivered',
+    value: '6,200+',
+    label: 'Learners on Cademys',
     description:
-      'Production-grade applications delivered across full-time roles and international freelance engagements.',
+      'A live learning platform I rebuilt from legacy PHP to NestJS, Next.js, and PostgreSQL.',
   },
   {
-    value: '40%',
-    label: 'Faster Dashboards',
-    description:
-      'Reduced SaaS dashboard load times through query optimization, caching, and efficient data access.',
+    value: '3',
+    label: 'Live Products on AWS',
+    description: 'Production hosting, IAM, S3, CI/CD, and monitoring I manage.',
   },
   {
-    value: '99.9%',
-    label: 'Application Uptime',
+    value: '8',
+    label: 'Case Studies',
     description:
-      'Maintained reliable AWS infrastructure for high-traffic, multi-tenant production environments.',
+      'Real production systems across SaaS, e-learning, and client work.',
   },
 ];

@@ -2,29 +2,29 @@ import type { Experience } from './types';
 
 export const experience: Experience[] = [
   {
-    period: 'Jan 2024 — Present',
-    title: 'Lead Full-Stack Engineer',
+    period: 'Feb 2025 — Present',
+    title: 'Full-Stack Engineer',
     company: 'Xphyre Inc.',
     description:
       'Own end-to-end delivery of multi-tenant insurance SaaS applications across React/Next.js, Node/NestJS, databases, AWS infrastructure, CI/CD, and production support.',
     highlights: [
-      'Lead and mentor 5 engineers',
-      '40% faster database queries',
-      '99.9% application uptime',
-      '60% faster deployments',
+      'Full-stack insurance SaaS delivery',
+      'Okta SSO & RBAC implementation',
+      'AWS deployment & CI/CD',
+      'Production support & performance tuning',
     ],
   },
   {
     period: 'Oct 2022 — Present',
-    title: 'Full-Stack Engineer & Technical Lead',
+    title: 'Co-Founder & Full-Stack Engineer',
     company: 'Cademys',
     description:
       'Lead the end-to-end evolution of an online learning platform, including its migration from legacy CodeIgniter to a modern Next.js, NestJS, PostgreSQL, and AWS architecture.',
     highlights: [
-      '4,000+ registered learners',
+      '6,200+ registered learners',
       'Platform architecture & roadmap',
       'Payments and protected video',
-      'AWS operations',
+      'Docker CI/CD & VPS operations',
     ],
   },
   {
@@ -49,7 +49,7 @@ export const experience: Experience[] = [
       'Delivered frontend and backend web applications for international clients, covering API integrations, responsive interfaces, debugging, and production deployments.',
     highlights: [
       'International clients',
-      '5-star client ratings',
+      'Positive client ratings',
       'Full-stack delivery',
       'Client communication',
     ],

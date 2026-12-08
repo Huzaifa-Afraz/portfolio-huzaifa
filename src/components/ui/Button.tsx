@@ -4,11 +4,11 @@ type Variant = 'primary' | 'secondary' | 'outline';
 
 const variants: Record<Variant, string> = {
   primary:
-    'bg-slate-900 text-white hover:bg-slate-800 border border-slate-900',
-  secondary:
     'bg-sky-600 text-white hover:bg-sky-700 border border-sky-600',
+  secondary:
+    'bg-white text-sky-700 hover:bg-sky-50 border border-sky-200',
   outline:
-    'bg-transparent text-slate-700 hover:bg-slate-50 border border-slate-300',
+    'bg-white text-slate-700 hover:border-sky-400 hover:text-sky-600 border border-slate-200',
 };
 
 const base =

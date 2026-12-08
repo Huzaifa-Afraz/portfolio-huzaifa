@@ -25,7 +25,7 @@ const principles = [
 
 export function About() {
   return (
-    <section id="about" className="bg-white py-24">
+    <section id="about" className="bg-white py-14 sm:py-20">
       <div className="mx-auto max-w-6xl px-6">
         <SectionHeading
           label="About"
@@ -42,9 +42,9 @@ export function About() {
               deployment.
             </p>
             <p>
-              At Xphyre, I lead a team of five engineers building multi-tenant
-              insurance software. At Cademys, I own the technical evolution of a
-              learning platform serving more than 4,000 registered learners.
+              At Xphyre, I build multi-tenant insurance software. At Cademys, I
+              own the technical evolution of a learning platform serving more
+              than 6,200 registered learners.
             </p>
             <p>
               My work includes Okta SSO and granular RBAC, insurance APIs,
@@ -54,9 +54,12 @@ export function About() {
             </p>
           </div>
 
-          <div className="grid grid-cols-1 gap-px bg-slate-200 sm:grid-cols-2">
+          <div className="grid grid-cols-1 gap-6 sm:grid-cols-2">
             {principles.map((item) => (
-              <div key={item.title} className="bg-white p-6">
+              <div
+                key={item.title}
+                className="rounded-xl border border-slate-200 bg-white p-6 transition-shadow duration-150 hover:shadow-md"
+              >
                 <h3 className="text-sm font-semibold text-slate-900">
                   {item.title}
                 </h3>

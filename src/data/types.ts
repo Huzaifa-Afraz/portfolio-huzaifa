@@ -7,6 +7,7 @@ export interface Project {
   results: string;
   features: string[];
   role: string;
+  link?: string;
 }
 
 export interface Skill {
