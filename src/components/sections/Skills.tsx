@@ -3,7 +3,7 @@ import { skills, strengths } from '@/data';
 
 export function Skills() {
   return (
-    <section id="skills" className="border-t border-slate-200 bg-slate-50 py-24">
+    <section id="skills" className="border-t border-slate-200 bg-slate-50 py-14 sm:py-20">
       <div className="mx-auto max-w-6xl px-6">
         <SectionHeading
           label="Skills"
@@ -21,7 +21,7 @@ export function Skills() {
                 {group.items.map((item) => (
                   <span
                     key={item}
-                    className="border border-slate-200 bg-white px-3 py-1.5 text-sm text-slate-700"
+                    className="rounded-full bg-sky-50 px-3 py-1.5 text-sm font-medium text-sky-700"
                   >
                     {item}
                   </span>

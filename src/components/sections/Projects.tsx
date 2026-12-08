@@ -11,7 +11,7 @@ export function Projects() {
   const hasMore = projects.length > INITIAL_COUNT;
 
   return (
-    <section id="projects" className="bg-white py-24">
+    <section id="projects" className="bg-white py-14 sm:py-20">
       <div className="mx-auto max-w-6xl px-6">
         <SectionHeading
           label="Projects"
@@ -23,7 +23,7 @@ export function Projects() {
           {visible.map((project) => (
             <article
               key={project.title}
-              className="border border-slate-200 bg-white"
+              className="overflow-hidden rounded-xl border border-slate-200 bg-white transition-shadow duration-150 hover:shadow-md"
             >
               <div className="border-b border-slate-200 px-8 py-6">
                 <h3 className="text-xl font-bold text-slate-900">
@@ -37,6 +37,16 @@ export function Projects() {
                     <Tag key={tag}>{tag}</Tag>
                   ))}
                 </div>
+                {project.link && (
+                  <a
+                    href={project.link}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="mt-4 inline-flex items-center gap-1 text-sm font-medium text-sky-600 transition-colors hover:text-sky-700"
+                  >
+                    Visit live site ↗
+                  </a>
+                )}
               </div>
 
               <div className="grid gap-px bg-slate-200 md:grid-cols-3">
@@ -74,7 +84,7 @@ export function Projects() {
                   {project.features.map((f) => (
                     <span
                       key={f}
-                      className="border border-sky-100 bg-sky-50 px-2.5 py-0.5 text-xs font-medium text-sky-700"
+                      className="rounded-full bg-sky-50 px-3 py-1 text-xs font-medium text-sky-700"
                     >
                       {f}
                     </span>
@@ -92,7 +102,7 @@ export function Projects() {
           <div className="mt-16 text-center">
             <button
               onClick={() => setShowAll(!showAll)}
-              className="inline-flex items-center gap-2 border border-slate-300 bg-white px-8 py-3 text-sm font-semibold text-slate-700 transition-colors hover:border-sky-400 hover:text-sky-600"
+              className="inline-flex items-center gap-2 rounded-full border border-slate-200 bg-white px-8 py-3 text-sm font-semibold text-slate-700 transition-colors hover:border-sky-400 hover:text-sky-600"
             >
               {showAll ? (
                 <>

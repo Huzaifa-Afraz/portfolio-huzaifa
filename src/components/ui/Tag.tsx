@@ -4,7 +4,7 @@ interface TagProps {
 
 export function Tag({ children }: TagProps) {
   return (
-    <span className="inline-block border border-slate-200 bg-slate-50 px-2.5 py-0.5 text-xs font-medium text-slate-600">
+    <span className="inline-block rounded-full bg-sky-50 px-3 py-1 text-xs font-medium text-sky-700">
       {children}
     </span>
   );

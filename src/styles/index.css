@@ -12,15 +12,15 @@
   --color-slate-800: #1e293b;
   --color-slate-900: #0f172a;
 
-  --color-sky-50: #f0f7ff;
-  --color-sky-100: #d6ebff;
-  --color-sky-200: #a8d4ff;
-  --color-sky-400: #40a9ff;
-  --color-sky-500: #1890ff;
-  --color-sky-600: #0070e0;
-  --color-sky-700: #0058b3;
-  --color-sky-800: #004090;
-  --color-sky-900: #002a6b;
+  --color-sky-50: #eff6ff;
+  --color-sky-100: #dbeafe;
+  --color-sky-200: #bfdbfe;
+  --color-sky-400: #60a5fa;
+  --color-sky-500: #3b82f6;
+  --color-sky-600: #2563eb;
+  --color-sky-700: #1d4ed8;
+  --color-sky-800: #1e40af;
+  --color-sky-900: #1e3a8a;
 
   --font-sans: "Inter", system-ui, -apple-system, sans-serif;
   --font-mono: "JetBrains Mono", "Fira Code", monospace;
@@ -43,5 +43,11 @@
   ::selection {
     background-color: var(--color-sky-100);
     color: var(--color-sky-900);
+  }
+
+  a:focus-visible,
+  button:focus-visible {
+    outline: 2px solid var(--color-sky-500);
+    outline-offset: 2px;
   }
 }

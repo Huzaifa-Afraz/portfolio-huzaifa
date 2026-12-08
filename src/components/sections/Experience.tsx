@@ -3,7 +3,7 @@ import { experience } from '@/data';
 
 export function Experience() {
   return (
-    <section id="experience" className="bg-white py-24">
+    <section id="experience" className="bg-white py-14 sm:py-20">
       <div className="mx-auto max-w-6xl px-6">
         <SectionHeading label="Experience" title="Career timeline." />
 
@@ -38,7 +38,7 @@ export function Experience() {
                 {role.highlights.map((h) => (
                   <span
                     key={h}
-                    className="border border-slate-200 bg-slate-50 px-2.5 py-0.5 text-xs text-slate-600"
+                    className="rounded-full bg-sky-50 px-3 py-1 text-xs font-medium text-sky-700"
                   >
                     {h}
                   </span>

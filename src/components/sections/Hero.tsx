@@ -11,7 +11,7 @@ export function Hero() {
             {stack.map((item) => (
               <span
                 key={item}
-                className="border border-slate-200 px-3 py-1 text-xs font-medium text-slate-500"
+                className="rounded-full bg-sky-50 px-3 py-1 text-xs font-medium text-sky-700"
               >
                 {item}
               </span>
