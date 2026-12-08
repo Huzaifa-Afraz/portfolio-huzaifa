@@ -30,13 +30,6 @@ export function Header() {
             </a>
           ))}
           <a
-            href="/Huzaifa_Afraz_Full_Stack_Developer_CV.pdf"
-            download
-            className="text-sm text-slate-500 transition-colors hover:text-slate-900"
-          >
-            Download CV
-          </a>
-          <a
             href="#contact"
             className="border border-sky-600 bg-sky-600 px-4 py-2 text-sm font-medium text-white transition-colors hover:bg-sky-700"
           >
@@ -79,14 +72,6 @@ export function Header() {
                 {link.label}
               </a>
             ))}
-            <a
-              href="/Huzaifa_Afraz_Full_Stack_Developer_CV.pdf"
-              download
-              onClick={() => setOpen(false)}
-              className="text-sm text-slate-600 transition-colors hover:text-slate-900"
-            >
-              Download CV
-            </a>
             <a
               href="#contact"
               onClick={() => setOpen(false)}

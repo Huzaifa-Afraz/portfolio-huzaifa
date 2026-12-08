@@ -38,13 +38,6 @@ export function Hero() {
             <LinkButton href="#projects" variant="outline">
               View Projects
             </LinkButton>
-            <LinkButton
-              href="/Huzaifa_Afraz_Full_Stack_Developer_CV.pdf"
-              download
-              variant="outline"
-            >
-              Download CV
-            </LinkButton>
           </div>
         </div>
       </div>
