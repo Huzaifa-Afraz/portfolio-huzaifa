@@ -14,7 +14,7 @@ export const stats: Stat[] = [
       'A live learning platform I rebuilt from legacy PHP to NestJS, Next.js, and PostgreSQL.',
   },
   {
-    value: '3',
+    value: '5+',
     label: 'Live Products on AWS',
     description: 'Production hosting, IAM, S3, CI/CD, and monitoring I manage.',
   },
